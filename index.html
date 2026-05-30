@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shikhar Sharma | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">SK<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="hero-tag">Full Stack Developer · CSE @ ABES Institute of Technology</p>
+      <h1 class="hero-name">Shikhar<br><span class="accent">Sharma</span></h1>
+      <p class="hero-desc">Building clean, functional web experiences — from frontend to backend. Passionate about DSA, systems, and shipping things that matter.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-avatar">
+      <div class="avatar-letter">S</div>
+      <div class="status-dot"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <p class="section-label">What I work with</p>
+    <h2 class="section-title">Skills <span class="accent">&</span> Stack</h2>
+    <div class="skills-grid" id="skills-grid">
+      <!-- Populated by JS from API -->
+      <div class="skill-card"><div class="skill-cat">Frontend</div><div class="skill-tags"><span>HTML/CSS</span><span>JavaScript</span><span>React.js</span></div></div>
+      <div class="skill-card"><div class="skill-cat">Backend</div><div class="skill-tags"><span>Node.js</span><span>Express.js</span><span>REST APIs</span></div></div>
+      <div class="skill-card"><div class="skill-cat">Languages</div><div class="skill-tags"><span>C++</span><span>Python</span><span>Java</span></div></div>
+      <div class="skill-card"><div class="skill-cat">Database</div><div class="skill-tags"><span>MongoDB</span><span>MySQL</span><span>PostgreSQL</span></div></div>
+      <div class="skill-card"><div class="skill-cat">CS Concepts</div><div class="skill-tags"><span>DSA</span><span>OOP</span><span>OS</span><span>DBMS</span></div></div>
+      <div class="skill-card"><div class="skill-cat">Tools</div><div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span></div></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <p class="section-label">What I've built</p>
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid" id="projects-grid">
+      <!-- Dynamically loaded from backend API -->
+      <p class="loading-msg">Loading projects...</p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <p class="section-label">Background</p>
+    <h2 class="section-title">Education <span class="accent">&</span> Experience</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-period">2024 – 2028</div>
+        <div class="timeline-content">
+          <h3>B.Tech — Computer Science Engineering</h3>
+          <p class="timeline-org">ABES Institute of Technology · AKTU University</p>
+          <p class="timeline-desc">Core subjects: Operating Systems, DBMS, Data Structures, OOP with Java, Technical Communication, Computer Networks.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-period">2024</div>
+        <div class="timeline-content">
+          <h3>Full Stack Developer (Self-Directed)</h3>
+          <p class="timeline-org">Personal Projects · GitHub</p>
+          <p class="timeline-desc">Built and deployed web applications independently — integrating React frontend, Express backend, and MongoDB database layers.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-period">Ongoing</div>
+        <div class="timeline-content">
+          <h3>Content Writer & Technical Blogger</h3>
+          <p class="timeline-org">Freelance</p>
+          <p class="timeline-desc">Writing technical articles, documentation, and structured notes. Translating complex concepts into readable content.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <p class="section-label">Let's connect</p>
+    <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p class="contact-text">I'm open to internships, collaborative projects, and opportunities to learn. Whether you have a project idea or just want to say hello — drop a message!</p>
+        <div class="contact-links">
+          <a href="mailto:shikhar@email.com" class="contact-item">📧 shikhar@email.com</a>
+          <a href="https://linkedin.com/in/shikhar" target="_blank" class="contact-item">💼 linkedin.com/in/shikhar</a>
+          <a href="https://github.com/shikhar" target="_blank" class="contact-item">🐙 github.com/shikhar</a>
+          <span class="contact-item">📍 Agra, Uttar Pradesh</span>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form" onsubmit="submitForm(event)">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" id="f-name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="f-email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="f-msg" placeholder="Tell me what you're thinking..." rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;">Send Message</button>
+        <p id="form-status" class="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Shikhar Sharma · Built with React + Node.js + MongoDB</p>
+    <a href="#home" class="back-top">↑ Back to top</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
